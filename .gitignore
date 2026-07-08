@@ -1,7 +1,32 @@
+# Python
 backend/venv/
 backend/__pycache__/
+backend/**/__pycache__/
+backend/*.py[cod]
 backend/.env
+backend/.env.local
+backend/*.db
 backend/research_assistant.db
+backend/*.lock
+backend/*.log
+backend/*.err
+backend/*.out
+backend/*.page
+backend/*.tmp
+backend/*.bat
+
+# Frontend
 frontend/node_modules/
 frontend/dist/
+
+# OS / IDE
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Secrets — never commit real keys
+backend/.env
+backend/.env.local
+!backend/.env.example

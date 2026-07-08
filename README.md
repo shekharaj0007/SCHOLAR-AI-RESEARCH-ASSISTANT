@@ -16,8 +16,8 @@ cd backend
 python3 -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env            # then paste your ANTHROPIC_API_KEY into .env
-uvicorn main:app --reload --port 8002
+cp .env.example .env            # then paste your ANTHROPIC_API_KEY into .env (never commit .env)
+uvicorn main:app --reload --port 8003
 ```
 
 ### 2. Frontend
@@ -28,8 +28,14 @@ npm run dev
 ```
 Open http://localhost:5174.
 
-> **Note:** Ports 5174 (frontend) and 8002 (backend) are used so this app
+> **Note:** Ports 5174 (frontend) and 8003 (backend) are used so this app
 > won't clash with other Vite/FastAPI projects on the default 5173/8000.
+
+## Security (before pushing to GitHub)
+
+- **Never** put real API keys in `.env.example` or any tracked file
+- Copy `.env.example` → `.env` locally and add your key there only
+- `.env` is gitignored — if GitHub blocks a push, revoke the exposed key at [console.anthropic.com](https://console.anthropic.com/settings/keys) and create a new one
 
 ## How it works
 1. **Upload** — PDF text is extracted with `pypdf` (page by page) and stored
