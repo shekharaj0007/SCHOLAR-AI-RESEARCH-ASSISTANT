@@ -4,6 +4,38 @@ Upload a PDF, get a structured summary, extract its citations, and ask
 questions about it — grounded in the actual paper text (no hallucinated
 answers about content that isn't there).
 
+
+
+# 📸 Application Screenshots
+
+## 🤖 AI Assistant
+
+![AI Assistant](assets/AI%20Assistant.png)
+
+---
+
+## 📊 AI Researcher Dashboard
+
+![AI Researcher Dashboard](assets/AI%20researcher%20Dashboard.png)
+
+---
+
+## 🔍 Discover Any Research Paper
+
+![Discover Any Research Paper](assets/Discover%20Any%20Research%20Paper.png)
+
+---
+
+## 📚 Extract Citations
+
+![Extract Citations](assets/Extract%20Citations.png)
+
+---
+
+## 🧪 Research Lab
+
+![Research Lab](assets/Reaseach%20Lab.png)
+
 ## Stack
 - **Backend:** FastAPI + SQLite + Anthropic API (`claude-sonnet-5`)
 - **Frontend:** React (Vite), plain CSS — no framework lock-in
