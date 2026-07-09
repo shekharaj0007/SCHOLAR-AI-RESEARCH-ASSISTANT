@@ -10,7 +10,7 @@ from anthropic import Anthropic
 from pdf_utils import truncate_for_model
 import demo_mode
 
-load_dotenv(Path(__file__).parent / ".env")
+load_dotenv(Path(__file__).parent / ".env", override=True)
 
 MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5")
 
