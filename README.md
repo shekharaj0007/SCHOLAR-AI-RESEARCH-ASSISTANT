@@ -5,7 +5,7 @@ questions about it — grounded in the actual paper text (no hallucinated
 answers about content that isn't there).
 
 
-
+LIVE DEPLOYMENT AT https://scholar-ai-research-assistant-1.onrender.com
 # 📸 Application Screenshots
 
 ## 🤖 AI Assistant
